@@ -1,8 +1,22 @@
 _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
-# GERADOR DE SENHAS
+# CHECKBOX
 
-* https://www.avast.com/pt-br/random-password-generator#pc
+* https://www.abuseipdb.com/
+* https://www.processchecker.com/file.php
+* https://sitelookup.mcafee.com/
+* https://mxtoolbox.com/
+* https://registro.br/tecnologia/ferramentas/whois/
+* https://www.talosintelligence.com/reputation
+* https://www.findip-address.com/
+* https://www.whatismyip.com/email-header-analyzer/
+
+***
+
+# COMMAND CHECKER
+
+* https://guialinux.uniriotec.br/
+* https://gtfobins.github.io/
 
 ***
 
@@ -10,6 +24,54 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
 * https://webssh.de/
 * https://www.net2ftp.com/
+
+***
+
+# FERRAMENTAS DE BLUE TEAM
+
+* https://www.trellix.com/en-us/downloads/free-tools.html
+* https://learn.microsoft.com/pt-br/sysinternals/downloads/sysinternals-suite
+
+***
+
+# FERRAMENTAS DE RED TEAM
+
+* https://github.com/fuzzdb-project/fuzzdb
+
+***
+
+# FERRAMENTAS OPEN SOURCE
+
+* https://www.talosintelligence.com/software
+
+***
+
+# GERADOR DE SENHAS
+
+* https://www.avast.com/pt-br/random-password-generator#pc
+
+***
+
+# IPCALC
+
+* https://jodies.de/ipcalc
+* https://www.iptp.net/pt_PT/iptp-tools/ip-calculator/
+
+***
+
+# ONLINE SCANS
+
+* https://pentest-tools.com/website-vulnerability-scanning/website-scanner
+* https://urlscan.io/
+
+***
+
+# RANSOMWARE
+
+* https://www.nomoreransom.org/crypto-sheriff.php?lang=pt
+* https://www.nomoreransom.org/pt/decryption-tools.html
+* https://www.trellix.com/en-us/downloads/free-tools/ransomware-decryption.html
+* https://www.knowbe4.com/ransomware-simulator
 
 ***
 
@@ -29,46 +91,6 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
 ***
 
-# COMMAND CHECKER
-
-* https://guialinux.uniriotec.br/
-* https://gtfobins.github.io/
-
-***
-
-# ONLINE SCANS
-
-* https://pentest-tools.com/website-vulnerability-scanning/website-scanner
-* https://urlscan.io/
-
-***
-
-# CHECKBOX
-
-* https://www.abuseipdb.com/
-* https://www.processchecker.com/file.php
-* https://sitelookup.mcafee.com/
-* https://mxtoolbox.com/
-* https://registro.br/tecnologia/ferramentas/whois/
-* https://www.talosintelligence.com/reputation
-* https://www.findip-address.com/
-* https://www.whatismyip.com/email-header-analyzer/
-
-***
-
-# FERRAMENTAS DE BLUE TEAM
-
-* https://www.trellix.com/en-us/downloads/free-tools.html
-* https://learn.microsoft.com/pt-br/sysinternals/downloads/sysinternals-suite
-
-***
-
-# FERRAMENTAS DE RED TEAM
-
-* https://github.com/fuzzdb-project/fuzzdb
-
-***
-
 # SECURITY DATABASES
 
 * https://attack.mitre.org/tactics/enterprise/
@@ -77,28 +99,6 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 * https://sslbl.abuse.ch/
 * https://urlhaus.abuse.ch/
 * https://threatfox.abuse.ch/
-
-***
-
-# IPCALC
-
-* https://jodies.de/ipcalc
-* https://www.iptp.net/pt_PT/iptp-tools/ip-calculator/
-
-***
-
-# RANSOMWARE
-
-* https://www.nomoreransom.org/crypto-sheriff.php?lang=pt
-* https://www.nomoreransom.org/pt/decryption-tools.html
-* https://www.trellix.com/en-us/downloads/free-tools/ransomware-decryption.html
-* https://www.knowbe4.com/ransomware-simulator
-
-***
-
-# FERRAMENTAS OPEN SOURCE
-
-* https://www.talosintelligence.com/software
 
 ***
 
