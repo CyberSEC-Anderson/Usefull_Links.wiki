@@ -29,7 +29,14 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
 ***
 
-# WEBSITES SCANS
+# COMMAND CHECKER
+
+* https://guialinux.uniriotec.br/
+* https://gtfobins.github.io/
+
+***
+
+# ONLINE SCANS
 
 * https://pentest-tools.com/website-vulnerability-scanning/website-scanner
 * https://urlscan.io/
@@ -58,7 +65,6 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
 # FERRAMENTAS DE RED TEAM
 
-* https://gtfobins.github.io/
 * https://github.com/fuzzdb-project/fuzzdb
 
 ***
