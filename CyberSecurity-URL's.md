@@ -2,7 +2,7 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
 # GERADOR DE SENHAS
 
-https://www.avast.com/pt-br/random-password-generator#pc
+* https://www.avast.com/pt-br/random-password-generator#pc
 
 ***
 
