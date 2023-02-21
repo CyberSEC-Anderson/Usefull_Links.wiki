@@ -52,8 +52,9 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
 ***
 
-# IPCALC
+# REDES
 
+* https://gsuite.tools/traceroute
 * https://jodies.de/ipcalc
 * https://www.iptp.net/pt_PT/iptp-tools/ip-calculator/
 
