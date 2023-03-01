@@ -100,7 +100,9 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 * https://sslbl.abuse.ch/
 * https://urlhaus.abuse.ch/
 * https://threatfox.abuse.ch/
+
 https://www.diretodoporao.com.br/
+https://www.acunetix.com/vulnerabilities/web/
 ***
 
 _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
