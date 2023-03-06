@@ -103,6 +103,9 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
 https://www.diretodoporao.com.br/
 https://www.acunetix.com/vulnerabilities/web/
+https://search.censys.io/
+https://www.shodan.io/
+https://socradar.io/free-edition/
 ***
 
 _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
