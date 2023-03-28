@@ -20,6 +20,23 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
 ***
 
+# LEAKS CHECKER
+
+* https://www.dehashed.com/
+* https://intelx.io/
+* https://snusbase.com/
+* https://leakcheck.io/
+* https://intelx.io/
+* https://leakpeek.com/
+* https://monitor.firefox.com/
+* https://haveibeenpwned.com/
+* https://scatteredsecrets.com/
+* https://amibreached.com/
+* https://leak-lookup.com/
+* https://haveibeensold.app/
+
+***
+
 # CONEXÃO SSH-FTP
 
 * https://webssh.de/
@@ -100,6 +117,8 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 * https://sslbl.abuse.ch/
 * https://urlhaus.abuse.ch/
 * https://threatfox.abuse.ch/
+
+# TEMPORÁRIO
 
 https://www.diretodoporao.com.br/
 https://www.acunetix.com/vulnerabilities/web/
