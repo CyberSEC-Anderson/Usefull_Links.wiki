@@ -10,6 +10,7 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 * https://www.talosintelligence.com/reputation
 * https://www.findip-address.com/
 * https://www.whatismyip.com/email-header-analyzer/
+* https://www.spamhaus.org/
 
 ***
 
@@ -99,6 +100,7 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 * https://www.hybrid-analysis.com/
 * https://www.joesandbox.com/#windows
 * https://cuckoosandbox.org/
+* https://github.com/cuckoosandbox/cuckoo
 * https://www.vmray.com/
 * https://www.browserling.com/
 * https://bellard.org/jslinux/
