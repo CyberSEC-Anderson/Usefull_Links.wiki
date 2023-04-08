@@ -11,6 +11,7 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 * https://www.findip-address.com/
 * https://www.whatismyip.com/email-header-analyzer/
 * https://www.spamhaus.org/
+* https://www.first.org/cvss/calculator/3.1
 
 ***
 
