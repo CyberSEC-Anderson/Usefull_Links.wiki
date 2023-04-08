@@ -28,8 +28,6 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 * https://intelx.io/
 * https://snusbase.com/
 * https://leakcheck.io/
-* https://intelx.io/
-* https://leakpeek.com/
 * https://monitor.firefox.com/
 * https://haveibeenpwned.com/
 * https://scatteredsecrets.com/
