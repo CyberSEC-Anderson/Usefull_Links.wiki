@@ -12,6 +12,9 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 * https://www.whatismyip.com/email-header-analyzer/
 * https://www.spamhaus.org/
 * https://www.first.org/cvss/calculator/3.1
+* https://www.speedguide.net/port.php?port=80
+* https://pt.wikipedia.org/wiki/Lista_de_portas_dos_protocolos_TCP_e_UDP
+* https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/default.aspx
 
 ***
 
