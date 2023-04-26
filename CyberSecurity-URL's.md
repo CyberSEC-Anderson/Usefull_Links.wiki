@@ -131,6 +131,7 @@ https://www.acunetix.com/vulnerabilities/web/
 https://search.censys.io/
 https://www.shodan.io/
 https://socradar.io/free-edition/
+https://media.licdn.com/dms/document/D561FAQFZjSfUuWqhCQ/feedshare-document-pdf-analyzed/0/1682208185951?e=1683158400&v=beta&t=TasFIzO90j7sYkpT8T0XWdZgtWZAbdiI9dZeU4YF68M
 ***
 
 _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
