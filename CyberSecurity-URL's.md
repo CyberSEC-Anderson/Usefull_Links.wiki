@@ -1,5 +1,7 @@
 _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
+***
+
 # CHECKBOX
 
 * https://www.abuseipdb.com/
@@ -32,6 +34,12 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
 * https://webssh.de/
 * https://www.net2ftp.com/
+
+***
+
+# ESTEGANOGRAFIA
+
+* https://stylesuxx.github.io/steganography/
 
 ***
 
@@ -137,10 +145,9 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
 ***
 
-# TEMPORÁRIO
+# ATUALIZAÇÃO
 
 * https://www.diretodoporao.com.br/
-* https://media.licdn.com/dms/document/D561FAQFZjSfUuWqhCQ/feedshare-document-pdf-analyzed/0/1682208185951?e=1683158400&v=beta&t=TasFIzO90j7sYkpT8T0XWdZgtWZAbdiI9dZeU4YF68M
 
 ***
 
