@@ -26,22 +26,7 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
 ***
 
-# LEAKS CHECKER
-
-* https://www.dehashed.com/
-* https://intelx.io/
-* https://snusbase.com/
-* https://leakcheck.io/
-* https://monitor.firefox.com/
-* https://haveibeenpwned.com/
-* https://scatteredsecrets.com/
-* https://amibreached.com/
-* https://leak-lookup.com/
-* https://haveibeensold.app/
-
-***
-
-# CONEXÃO SSH-FTP
+# CONEXÃO SSH-FTP ONLINE
 
 * https://webssh.de/
 * https://www.net2ftp.com/
@@ -61,9 +46,12 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
 ***
 
-# FERRAMENTAS OPEN SOURCE
+# FERRAMENTAS OPEN SOURCE INTELLIGENCE
 
 * https://www.talosintelligence.com/software
+* https://search.censys.io/
+* https://www.shodan.io/
+* https://socradar.io/free-edition/
 
 ***
 
@@ -73,11 +61,18 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 
 ***
 
-# REDES
+# LEAKS CHECKER
 
-* https://gsuite.tools/traceroute
-* https://jodies.de/ipcalc
-* https://www.iptp.net/pt_PT/iptp-tools/ip-calculator/
+* https://www.dehashed.com/
+* https://intelx.io/
+* https://snusbase.com/
+* https://leakcheck.io/
+* https://monitor.firefox.com/
+* https://haveibeenpwned.com/
+* https://scatteredsecrets.com/
+* https://amibreached.com/
+* https://leak-lookup.com/
+* https://haveibeensold.app/
 
 ***
 
@@ -95,6 +90,14 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 * https://www.nomoreransom.org/pt/decryption-tools.html
 * https://www.trellix.com/en-us/downloads/free-tools/ransomware-decryption.html
 * https://www.knowbe4.com/ransomware-simulator
+
+***
+
+# REDES
+
+* https://gsuite.tools/traceroute
+* https://jodies.de/ipcalc
+* https://www.iptp.net/pt_PT/iptp-tools/ip-calculator/
 
 ***
 
@@ -124,14 +127,19 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 * https://urlhaus.abuse.ch/
 * https://threatfox.abuse.ch/
 
+***
+
+# VULNERABILIDADES WEB
+
+* https://www.acunetix.com/vulnerabilities/web/
+
+***
+
 # TEMPORÁRIO
 
-https://www.diretodoporao.com.br/
-https://www.acunetix.com/vulnerabilities/web/
-https://search.censys.io/
-https://www.shodan.io/
-https://socradar.io/free-edition/
-https://media.licdn.com/dms/document/D561FAQFZjSfUuWqhCQ/feedshare-document-pdf-analyzed/0/1682208185951?e=1683158400&v=beta&t=TasFIzO90j7sYkpT8T0XWdZgtWZAbdiI9dZeU4YF68M
+* https://www.diretodoporao.com.br/
+* https://media.licdn.com/dms/document/D561FAQFZjSfUuWqhCQ/feedshare-document-pdf-analyzed/0/1682208185951?e=1683158400&v=beta&t=TasFIzO90j7sYkpT8T0XWdZgtWZAbdiI9dZeU4YF68M
+
 ***
 
 _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
