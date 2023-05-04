@@ -15,6 +15,8 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 * https://www.speedguide.net/port.php?port=80
 * https://pt.wikipedia.org/wiki/Lista_de_portas_dos_protocolos_TCP_e_UDP
 * https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/default.aspx
+* https://www.sslshopper.com/ssl-checker.html#hostname=https://amibreached.com/
+* https://macvendors.com/
 
 ***
 
