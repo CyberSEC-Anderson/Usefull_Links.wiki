@@ -19,6 +19,7 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 * https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/default.aspx
 * https://www.sslshopper.com/ssl-checker.html#hostname=https://amibreached.com/
 * https://macvendors.com/
+* https://watchdog.axur.io/
 
 ***
 
