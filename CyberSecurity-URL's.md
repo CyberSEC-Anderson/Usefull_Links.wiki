@@ -150,6 +150,10 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 # ATUALIZAÇÃO
 
 * https://www.diretodoporao.com.br/
+* https://www.cisa.gov/
+* https://www.ncsc.gov.uk/
+* https://www.spamhaus.org/
+* https://isc.sans.edu/diary/Suspicious+Domains+Tracking+Dashboard/23046
 
 ***
 
