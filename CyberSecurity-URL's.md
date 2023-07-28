@@ -86,6 +86,7 @@ _Autor: Anderson Silva Lima (www.linkedin.com/in/ls-anderson)_
 * https://amibreached.com/
 * https://leak-lookup.com/
 * https://haveibeensold.app/
+* https://www.hudsonrock.com/threat-intelligence-cybercrime-tools
 
 ***
 
